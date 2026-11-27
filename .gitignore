@@ -1,0 +1,26 @@
+
+# Dependencies
+node_modules/
+
+# Playwright output
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Local environment values
+.env
+.env.*
+!.env.example
+
+# Browser authentication and session state
+/playwright/.auth/
+**/.auth/
+**/*auth-state*.json
+**/*storage-state*.json
+**/*storageState*.json
+**/*browser-session*.json
+**/*session-state*.json
+
+# Local Playwright MCP snapshots
+/.playwright-mcp/
